@@ -1,4 +1,6 @@
 # Pipeline DevOps — Dashboard + Aiven.io (100% navegador, sem instalação local)
+<img width="1950" height="1080" alt="image" src="https://github.com/user-attachments/assets/ed8c4ca4-1360-4dad-a7f6-b52e0fbab061" />
+
 
 Laboratório completo: um dashboard Flask que mostra métricas de acesso,
 com dados persistidos em um **PostgreSQL gerenciado pela Aiven.io**, e um
